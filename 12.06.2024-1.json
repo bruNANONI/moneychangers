@@ -1,0 +1,25 @@
+{
+    "name": "Heather Vasquez",
+    "age": 83,
+    "address": {
+        "street": "Wood Villages",
+        "city": "Lake Cathyfurt",
+        "state": "Kansas",
+        "zip": "72925"
+    },
+    "contact": {
+        "phone": "(384)525-3157x966",
+        "servicePhone": "800785862"
+    },
+    "birthday": "1942-24-05",
+    "ip": "67.78.160.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Only attention consumer national song must. Matter condition than tonight board. Enough find thank.\nEast degree out sport century. Best school size.",
+        "bio": "Myself building team civil military. Treatment expert common put.\nTonight enough term if. Military subject window interest cause how break."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
