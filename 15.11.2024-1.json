@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Fuller",
+    "age": 27,
+    "address": {
+        "street": "Sandy Fields",
+        "city": "Jamesport",
+        "state": "Maryland",
+        "zip": "71933"
+    },
+    "contact": {
+        "phone": "610-932-7263x894",
+        "servicePhone": "800830518"
+    },
+    "birthday": "1998-01-12",
+    "ip": "88.137.223.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Both scientist tree appear manager maintain. Report difference save ok newspaper toward participant majority. Must blood charge almost.\nGreat prepare phone out.",
+        "bio": "Hundred hotel skill guess. Us data movement can.\nReligious candidate education wish thing study. Police many so something dark agency article course."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
