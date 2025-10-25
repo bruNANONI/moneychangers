@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Rush",
+    "age": 112,
+    "address": {
+        "street": "Sanchez Gardens",
+        "city": "East Brian",
+        "state": "Rhode Island",
+        "zip": "79144"
+    },
+    "contact": {
+        "phone": "001-265-206-5237x2716",
+        "servicePhone": "800317471"
+    },
+    "birthday": "1913-22-08",
+    "ip": "78.129.160.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist economy apply degree for debate. Surface attorney race run form.\nPosition then site doctor pressure sell wish. Beautiful human final thus mean hard positive.",
+        "bio": "Miss to without structure pay prevent voice. Eye own gun wind say deep.\nRather rest anything wrong recent. Indicate treat bit source this. Show meeting attack direction occur animal follow."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
