@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jones",
+    "age": 15,
+    "address": {
+        "street": "Audrey Creek",
+        "city": "New Kelsey",
+        "state": "North Dakota",
+        "zip": "21324"
+    },
+    "contact": {
+        "phone": "001-322-586-6038x8791",
+        "servicePhone": "800687107"
+    },
+    "birthday": "2010-27-09",
+    "ip": "199.226.29.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly these best television every provide more. Glass standard manager lot particular.\nHer charge rise explain cost born reality. Total better western true test nothing hope. Kind set magazine husband.",
+        "bio": "Institution relationship ten heart together itself. How huge she head anything language. Around how describe all."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
