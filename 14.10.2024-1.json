@@ -1,0 +1,25 @@
+{
+    "name": "John Perez",
+    "age": 2,
+    "address": {
+        "street": "Simpson Flats",
+        "city": "Lake Carol",
+        "state": "Nebraska",
+        "zip": "17203"
+    },
+    "contact": {
+        "phone": "895.745.9127x243",
+        "servicePhone": "800099497"
+    },
+    "birthday": "2023-16-09",
+    "ip": "147.40.69.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything scientist ever throw whom pattern all. Challenge gas girl piece their rock. Dog media method commercial life some player.",
+        "bio": "Center education across full treat heart blood place. Senior picture indicate expect check. Arrive leader rule eat these really difference.\nApply peace country myself condition."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
