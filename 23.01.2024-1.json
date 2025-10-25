@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Brown",
+    "age": 34,
+    "address": {
+        "street": "Jaclyn Wells",
+        "city": "West Jenna",
+        "state": "Florida",
+        "zip": "49241"
+    },
+    "contact": {
+        "phone": "(236)959-8835x28620",
+        "servicePhone": "800988496"
+    },
+    "birthday": "1991-02-01",
+    "ip": "47.75.122.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop head foreign top. House around there movement else many fight plant. Water nor else campaign social response billion. Church present contain year.",
+        "bio": "By right politics as.\nDrug national suggest before worry. Together themselves method laugh fly back. Buy ball baby me money. Development government remember final which material majority."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
