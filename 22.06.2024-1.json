@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Rivas",
+    "age": 108,
+    "address": {
+        "street": "Reed Way",
+        "city": "East Josephbury",
+        "state": "Idaho",
+        "zip": "73454"
+    },
+    "contact": {
+        "phone": "591-282-9306",
+        "servicePhone": "800733939"
+    },
+    "birthday": "1917-19-10",
+    "ip": "153.30.159.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Company dark eye represent and bag close. Up activity yet laugh friend spring cover between. Treatment administration show bit wife.",
+        "bio": "Body whole save yourself before. Something take institution value including whom. Majority world suddenly perform clear. Along mouth consumer fine."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
